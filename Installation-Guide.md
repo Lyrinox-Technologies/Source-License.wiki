@@ -7,14 +7,14 @@ Complete installation instructions for Source-License on all supported platforms
 ### System Requirements
 
 **Minimum Requirements:**
-- **Ruby**: 3.4.4 or higher
+- **Ruby**: 3.4.7 or higher
 - **Database**: MySQL 5.7+, PostgreSQL 9.6+, or SQLite 3.8+ (development only)
 - **Memory**: 512MB RAM minimum, 1GB+ recommended
 - **Storage**: 1GB available disk space
 - **Git**: For cloning the repository
 
 **Recommended for Production:**
-- **Ruby**: Latest stable version (3.4.4+)
+- **Ruby**: Latest stable version (3.4.7+)
 - **Database**: MySQL 8.0+ or PostgreSQL 12+
 - **Memory**: 2GB+ RAM
 - **Storage**: SSD storage with regular backups
@@ -23,7 +23,7 @@ Complete installation instructions for Source-License on all supported platforms
 ### Platform Support
 
 Source-License supports the following platforms:
-- **Windows**: Windows 10/11 with PowerShell 5.1+
+- **Windows**: Windows 10/11 with PowerShell 7+
 - **Linux**: Ubuntu 18.04+, Debian 9+, CentOS 7+, RHEL 7+
 - **macOS**: macOS 10.14+ (Mojave)
 
@@ -106,8 +106,8 @@ brew install ruby
 
 # Using rbenv (recommended)
 brew install rbenv
-rbenv install 3.4.4
-rbenv global 3.4.4
+rbenv install 3.4.7
+rbenv global 3.4.7
 ```
 
 ### Step 2: Install Database
@@ -386,7 +386,7 @@ gem 'mail'
 
 1. **Create Dockerfile:**
    ```dockerfile
-   FROM ruby:3.4.4-alpine
+   FROM ruby:3.4.7-alpine
    
    WORKDIR /app
    
@@ -463,7 +463,7 @@ tail -f logs/error.log
 
 **Ruby Version Error:**
 ```
-Source-License requires Ruby 3.4.4 or higher
+Source-License requires Ruby 3.4.7 or higher
 ```
 **Solution:** Install correct Ruby version using rbenv or RVM
 

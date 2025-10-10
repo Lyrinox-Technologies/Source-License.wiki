@@ -7,7 +7,7 @@ Comprehensive guide for developers working on Source-License, including setup, a
 ### Development Environment Setup
 
 #### Prerequisites
-- **Ruby**: 3.4.4 or higher
+- **Ruby**: 3.4.7 or higher
 - **Git**: Version control
 - **Database**: MySQL, PostgreSQL, or SQLite for development
 - **Text Editor**: VS Code, RubyMine, or your preferred editor

@@ -10,20 +10,20 @@ Comprehensive troubleshooting guide for common issues, error resolution, and mai
 
 **Error:**
 ```
-Source-License requires Ruby 3.4.4 or higher. Current version: 2.7.0
+Source-License requires Ruby 3.4.7 or higher. Current version: 2.7.0
 ```
 
 **Solution:**
 1. **Install correct Ruby version**:
    ```bash
    # Using rbenv (recommended)
-   rbenv install 3.4.4
-   rbenv global 3.4.4
+   rbenv install 3.4.7
+   rbenv global 3.4.7
    rbenv rehash
    
    # Using RVM
-   rvm install 3.4.4
-   rvm use 3.4.4 --default
+   rvm install 3.4.7
+   rvm use 3.4.7 --default
    
    # Verify installation
    ruby --version

@@ -112,14 +112,14 @@ Source-License follows a modular Ruby/Sinatra architecture:
 ## 📊 System Requirements
 
 ### Minimum Requirements
-- **Ruby**: 3.4.4 or higher
+- **Ruby**: 3.4.7 or higher
 - **Database**: MySQL 5.7+, PostgreSQL 9.6+, or SQLite 3.8+ (development only)
 - **Memory**: 512MB RAM minimum, 1GB+ recommended
 - **Storage**: 1GB available disk space
 - **Network**: HTTPS capability for production deployments
 
 ### Recommended Production Environment
-- **Ruby**: Latest stable version (3.4.4+)
+- **Ruby**: Latest stable version (3.4.7+)
 - **Database**: MySQL 8.0+ or PostgreSQL 12+ with connection pooling
 - **Memory**: 2GB+ RAM for optimal performance
 - **Storage**: SSD storage with regular backups
