@@ -14,6 +14,7 @@ This wiki provides complete documentation for installation, configuration, devel
 - **[Installation Guide](Installation-Guide)** - Complete setup instructions for all platforms
 - **[Configuration](Configuration)** - Environment and application configuration
 - **[Quick Start](Quick-Start)** - Get up and running in minutes
+- **[Software Development Kits](SDK-List)** - A list of links to all official SDKs
 
 #### 🏗️ Architecture & Development
 - **[Architecture Overview](Architecture-Overview)** - System design and component structure
